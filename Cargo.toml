@@ -1,0 +1,11 @@
+[package]
+name = "utc_now"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "UTC_NOW"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
